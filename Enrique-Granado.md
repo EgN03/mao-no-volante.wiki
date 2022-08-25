@@ -7,4 +7,4 @@
 
 * Tem muitas coisas que gosto de fazer como, ler, escutar músicas (Gosto de muitos gêneros, mas Rock e Anos 80 e 90 são os que mais escuto), jogar joguinhos, assistir e praticar esportes principalmente futebol, aprender coisas novas, ir ao estádio e de tecnologias! E com que eu trabalho!? Sou estagiário de Salesforce!!
 
-![](https://c.tenor.com/nfM8lsGn2RMAAAAC/star-wars-thumbs-up.gif)
+![](https://gifman.net/wp-content/uploads/2019/06/deadpool-02.gif)
