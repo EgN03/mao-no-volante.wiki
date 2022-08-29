@@ -22,8 +22,7 @@
 1. Registrar dados (Dados pessoais como, CPF, CNH, E-mail e telefone).
 1. Escolher o modelo do veículo e quantidade de dias da locação.
 3. Efetuar o pagamento.
-4. Devolve o veículo, caso haja algum avaria com o veículo, informar a locadora, e aguardar as 
-instruções da locadora. E se necessário pagar o valor da franquia.
+4. Devolve o veículo.
 
 * Mão no Volante:
 1. Recebimento de dados e solicitação do cliente.
@@ -31,15 +30,12 @@ instruções da locadora. E se necessário pagar o valor da franquia.
 3.Recebe a avaliação do DETRAN e aceita ou nega a solicitação do cliente.
 4. Se aceita a locação, e segue com a aprovação de pagamento do cliente.
 5. Atende o cliente e dando as chaves e o carro. 
-6. Recebe o carro do cliente e verifica se está tudo certo. Se há avaria aciona o seguro.
-7. Se houver necessidade do pagamento da franquia do veículo, a locadora informa o valor ao cliente.
+6. Recebe o carro do cliente.
 
 * DETRAN:
 1. Recebe a CNH do cliente e verifica a quantidade de multas e se possui 2 anos ou mais da própria.
 
 
-* Seguradora:
-1. Avalia a avaria do veículo e forma o procedimento.
 
 
 
