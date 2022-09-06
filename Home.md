@@ -41,5 +41,6 @@
 
 
 > # Fluxo das Atividades de Negócio - Aluguel de Veículos.
-![image](https://user-images.githubusercontent.com/83346303/187057225-0a5293cd-e05e-4267-9199-f2f645e98319.png)
+![image](https://user-images.githubusercontent.com/83346303/188550750-59412b55-5130-4464-87d1-d433a6afef5c.png)
+
 
