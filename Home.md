@@ -27,7 +27,7 @@
 * Mão no Volante:
 1. Recebimento de dados e solicitação do cliente.
 2. Verificação da CNH no DETRAN e se há multa, e se houver quantas são.
-3.Recebe a avaliação do DETRAN e aceita ou nega a solicitação do cliente.
+3. Recebe a avaliação do DETRAN e aceita ou nega a solicitação do cliente.
 4. Se aceita a locação, e segue com a aprovação de pagamento do cliente.
 5. Atende o cliente e dando as chaves e o carro. 
 6. Recebe o carro do cliente.
