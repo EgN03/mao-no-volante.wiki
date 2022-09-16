@@ -20,9 +20,10 @@
 
 * Clientes: 
 1. Registrar dados (Dados pessoais como, CPF, CNH, E-mail e telefone).
-1. Escolher o modelo do veículo e quantidade de dias da locação.
+2. Escolher o modelo do veículo e quantidade de dias da locação.
 3. Efetuar o pagamento.
 4. Devolve o veículo.
+5. Pagamaento da multas/taxas extras aplicadas.
 
 * Mão no Volante:
 1. Recebimento de dados e solicitação do cliente.
@@ -31,6 +32,8 @@
 4. Se aceita a locação, e segue com a aprovação de pagamento do cliente.
 5. Atende o cliente e dando as chaves e o carro. 
 6. Recebe o carro do cliente.
+7. Verifica condição do carro devolvido e aplica taxas extras para pagamento caso necessite.
+8. Aplica taxas extras para pagamento caso a devolução foi atrasada.
 
 * DETRAN:
 1. Recebe a CNH do cliente e verifica a quantidade de multas e se possui 2 anos ou mais da própria.
