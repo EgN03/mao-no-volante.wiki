@@ -49,3 +49,5 @@
 
 > # Fluxo das Atividades de Negócio - Devolução do Veículo.
 ![image](https://user-images.githubusercontent.com/99964266/190532182-9d8dd3b1-e47e-423a-ab61-7dbb39ff0ddc.png)
+
+> # Diagrama de Caso de Uso.
