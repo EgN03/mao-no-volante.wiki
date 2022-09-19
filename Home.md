@@ -52,3 +52,14 @@
 
 > # Diagrama de Caso de Uso.
 ![image](https://user-images.githubusercontent.com/83346303/190938623-3ada11b1-46ee-4609-ba03-33f78af3a347.png)
+<h3>Dicionário:</h3>
+
+* Atores: 
+1.  Cliente - Vai alugar o veículo, colocar os dados, fazer o pagamento e fazer a devolução do veículo.
+2.  Mão no Volante - Vai receber os dados do Cliente, fazer o recibo do pagamento e concluir a devolução do veículo.
+* Casos de Uso:
+1.  Alugar veículo - Cliente vai alugar o veículo da locadora Mão no Volante.
+2.  Receber os dados - Mão no volante irá receber os dados do cliente e verificar no DETRAN.
+3.  Pagamento - Cliente vai efetuar o pagamento para a locadora.
+4.  Efetuar recebimento - Mão no volante vai realizar o recebimento do pagamento para o cliente.
+5.  Devolução do veículo - Cliente devolve o veículo para a locadora.
