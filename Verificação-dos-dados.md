@@ -15,8 +15,3 @@
 <tr><th>Cliente</th><th>Mão no volante</th>
 <tr><th></th><th>1. Verifica se o cliente está apto para efetuar a locação.</th>
 
-# Fluxo alternativo
-<table border="1" cellpadding="1">
-<tr><th>Cliente</th><th>Mão no volante</th>
-<tr><th></th><th>1.1 Sistema muda status do usuário para bloqueado.</th>
-<tr><th></th><th>1.2.	Sistema envia uma mensagem informando a negação da locação e o encerramento do processo.</th>
