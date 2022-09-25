@@ -6,4 +6,4 @@
 * [Verificação dos dados](https://github.com/EgN03/mao-no-volante/wiki/Verificação-de-dados)
 
 ### Enzo Damato
-* [Devolução e pagamento do veículo](https://github.com/EgN03/mao-no-volante/wiki/Pagamento-e-devolução-do-veículo)
+* [Devolução e pagamento do veículo](https://github.com/EgN03/mao-no-volante/wiki/devolu%C3%A7%C3%A3o-do-ve%C3%ADculo)
