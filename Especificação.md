@@ -15,6 +15,6 @@
 <table border="1" cellpadding="1">
 
 <tr><th>Cliente</th><th>Mão no volante</th>
-<tr><th></th><th>1. Consulta os dados do cliente e verifica o CPF no sistema do DETRAN.</th>
+<tr><th></th><th>Verifica se o cliente está apto para efetuar a locação. </th>
 
 
