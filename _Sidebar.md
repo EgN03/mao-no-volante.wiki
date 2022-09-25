@@ -1,6 +1,6 @@
 **Home**
 * [HOME](https://github.com/EgN03/mao-no-volante/wiki)
-* [ESPECIFICAÇÃO CASOS DE USO]()
+* [ESPECIFICAÇÃO CASOS DE USO](https://github.com/EgN03/mao-no-volante/wiki/Menu-especificações)
 
 **Integrantes do grupo:**
 
