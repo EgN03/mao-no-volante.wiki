@@ -16,5 +16,5 @@
 
 <tr><th>Cliente</th><th>Mão no volante</th>
 <tr><th></th><th>Verifica se o cliente está apto para efetuar a locação. </th>
-
+</table>
 
