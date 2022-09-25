@@ -1,2 +1,4 @@
+# ESPECIFICAÇÕES CASOS DE USO 
 
-* [Caso 2](https://github.com/EgN03/mao-no-volante/wiki/Especificação)
+* [Recebimento da locação](https://github.com/EgN03/mao-no-volante/wiki/Especificação)
+* [Verificação dos dados](https://github.com/EgN03/mao-no-volante/wiki/Especificação)
