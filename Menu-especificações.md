@@ -3,6 +3,6 @@
 ### Gustavo Saad 
 
 ### Enrique Granado Novaes 
-* [Recebimento da locação](https://github.com/EgN03/mao-no-volante/wiki/Especificação)
+* [Verificação dos dados](https://github.com/EgN03/mao-no-volante/wiki/Verificação-de-dados)
 
 ### Enzo Damato
