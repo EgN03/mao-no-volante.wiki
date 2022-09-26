@@ -14,6 +14,6 @@
 <table border="1" cellpadding="1">
 
 <tr><th>Cliente</th><th>Mão no volante</th>
-<tr><th>1. Entra no app e preenche os dados pessoais (nome, CPF, endereço eletrônico e telefone) e escolhe o veículo.</th><th></th>
+<tr><th>1. Preenche os dados pessoais dentro do aplicativo (nome, CPF, endereço eletrônico e telefone) e escolhe o veículo.</th><th></th>
 <tr><th>2. Lê e aceita os termos de uso da locação do veículo.</th><th></th></tr>
 </table>
