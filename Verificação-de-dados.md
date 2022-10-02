@@ -24,3 +24,7 @@
 <tr><th></th><th>1.1.  Sistema muda status do usuário para bloqueado.</th>
 <tr><th></th><th>1.2.  Sistema envia uma mensagem informando a negação da locação e o encerramento do processo.</th>
 </table>
+
+# PROTÓTIPO
+![image](https://user-images.githubusercontent.com/83346303/193441474-b1e3d1c6-2b1a-4e6d-9b38-0dd1ec4e1d17.png)
+
