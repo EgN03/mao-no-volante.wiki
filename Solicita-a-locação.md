@@ -18,5 +18,12 @@
 <tr><th></th><th>2. Aplicativo mostra campos e requisita informações a serem preenchidas.</th>
 <tr><th>3. Preenche os dados pessoais dentro do aplicativo (nome, CPF, CNH, foto do RG, endereço eletrônico e telefone) e escolhe o veículo.</th>
 <tr><th>4. Lê e aceita os termos de uso da locação do veículo.</th><th></th>
-<tr><th></th><th>5. Informações são enviadas para análise e aprovação</th>
+<tr><th>5. Cliente informa que inseriu todas suas informações e aguarda análise.</th><th>6. Informações são enviadas para análise e aprovação</th>
 </table>
+
+![image](https://user-images.githubusercontent.com/99964266/193478731-478cf650-e05f-4e99-90b7-f2d11015ba81.png)
+
+![image](https://user-images.githubusercontent.com/99964266/193478780-5c1ff121-db26-4ac8-80c1-d933160a5d52.png)
+
+
+
