@@ -25,6 +25,9 @@
 <tr><th></th><th>1.2.  Sistema envia uma mensagem informando a negação da locação e o encerramento do processo.</th>
 </table>
 
-# PROTÓTIPO
-![image](https://user-images.githubusercontent.com/83346303/193441474-b1e3d1c6-2b1a-4e6d-9b38-0dd1ec4e1d17.png)
+# Protótipos
+## Dados enviados para verificação
+![image](https://user-images.githubusercontent.com/83346303/193480727-8cc566fa-e1f7-4efe-81f4-1d24334d2313.png)
 
+## Dados verificados
+![image](https://user-images.githubusercontent.com/83346303/193480753-ba3dfb80-7f93-45e8-a9d8-f87c2d503d85.png)
