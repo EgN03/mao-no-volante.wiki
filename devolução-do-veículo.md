@@ -28,5 +28,5 @@
 
 ## Protótipo
 
-![image](https://user-images.githubusercontent.com/79601694/193480281-aa0d3fbd-780b-411c-b5dc-6199e031a7e2.png)
+![image](https://user-images.githubusercontent.com/79601694/193480896-f49ccd7c-2c25-42ac-a81f-9a3b8c415e9e.png)
 
