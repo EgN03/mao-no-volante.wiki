@@ -24,3 +24,9 @@
 <tr><th></th><th>1.1.  Salva avarías do veiculo no sistema.</th>
 <tr><th></th><th>1.2.  Informa valor da multa e continua do passo #3.</th>
 </table>
+
+
+## Protótipo
+
+![image](https://user-images.githubusercontent.com/79601694/193480281-aa0d3fbd-780b-411c-b5dc-6199e031a7e2.png)
+
