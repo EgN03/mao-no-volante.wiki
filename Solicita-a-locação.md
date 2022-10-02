@@ -1,5 +1,5 @@
 ### Gustavo Saad - 32173091
-# Casos da solicitação da locação
+# Caso de uso da Solicitação da Locação
 <table border="1" cellpadding="1">
 <tr><th>Identificador</th><th>UC001</th>
 <tr><th>Nome</th><td>Solicita locação</td>
