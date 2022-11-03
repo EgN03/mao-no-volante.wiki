@@ -1,8 +1,8 @@
 ### Gustavo Saad - 32173091
-# Caso de uso da Solicitação da Locação
+# Caso de uso da Solicitação e Aprovação da Locação
 <table border="1" cellpadding="1">
 <tr><th>Identificador</th><th>UC001</th>
-<tr><th>Nome</th><td>Solicita locação</td>
+<tr><th>Nome</th><td>Solicita e aprova locação</td>
 <tr><th>Atores</th><td>Cliente e Funcionário do Mão no Volante</td>
 <tr><th>Sumário</th><td>Cliente solicita a locação do veículo, Funcionário confirma dados e aprova solicitação.</td>
 <tr><th>Pré-condição</th><td>Não há</td>
@@ -10,7 +10,7 @@
 </table>
 
 
-# Fluxo principal
+# Fluxo principal 1
 <table border="1" cellpadding="1">
 
 <tr><th>Cliente</th><th>Mão no volante</th>
@@ -25,9 +25,14 @@
 <tr><th></th><th>9. Informações são enviadas para análise e aprovação</th>
 </table>
 
-![image](https://user-images.githubusercontent.com/99964266/193478731-478cf650-e05f-4e99-90b7-f2d11015ba81.png)
+![image](https://user-images.githubusercontent.com/99964266/199624643-fb0764ec-a37c-4750-91ea-4132602946a8.png)
 
-![image](https://user-images.githubusercontent.com/99964266/193478780-5c1ff121-db26-4ac8-80c1-d933160a5d52.png)
+![image](https://user-images.githubusercontent.com/99964266/199624691-40e8a87e-e009-4107-a6c9-9304ce28e233.png)
+
+![image](https://user-images.githubusercontent.com/99964266/199624736-596dcc42-bdf5-45de-b77b-5cca61d4479f.png)
+
+![image](https://user-images.githubusercontent.com/99964266/199624761-53a99524-c6a3-4904-84c6-2f1a73f17b05.png)
+
 
 
 
