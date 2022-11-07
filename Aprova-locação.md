@@ -21,7 +21,14 @@
 
 ##  Fluxo alternativo - Passo 2 - locação negada
 <table border="1" cellpadding="1">
-<tr><th>Cliente</th><th>Mão no volante</th></tr>
-<tr><th></th><th>1.1.  Sistema muda status do usuário para bloqueado.</th>
-<tr><th></th><th>1.2.  Sistema envia uma mensagem informando a negação da locação e o encerramento do processo.</th>
+<tr><th>Funcionário</th><th>Sistema</th></tr>
+<tr><th>1. Verifica no sistema a próxima locação aprovada a ser feita.</th><th></th>
+<tr><th>2. Funcionário reserva o veículo.</th><th></th>
+<tr><th></th><th>3. Bloqueia o veículo no sistema.</th>
+<tr><th>4. Verfica no sistema o número do cartão de crédito do cliente.</th><th></th>
+<tr><th></th><th>5. O sistema fornece o número do cartão de crédito.</th>
+<tr><th>6. Faz a pré-autorização </th><th></th>
+<tr><th></th><th></th>
+<tr><th></th><th></th>
+
 </table>
