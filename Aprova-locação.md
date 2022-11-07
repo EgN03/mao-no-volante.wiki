@@ -27,8 +27,8 @@
 <tr><th></th><th>3. Bloqueia o veículo no sistema.</th>
 <tr><th>4. Verfica no sistema o número do cartão de crédito do cliente.</th><th></th>
 <tr><th></th><th>5. O sistema fornece o número do cartão de crédito.</th>
-<tr><th>6. Faz a pré-autorização </th><th></th>
-<tr><th></th><th></th>
-<tr><th></th><th></th>
+<tr><th>6. Faz a pré-autorização do valor da locação e do seguro.</th><th></th> <!--Faz seguro para cobrir eventuais danos no carro. -->
+<tr><th></th><th>7. Contabiliza no sistema a pré-autorização.</th>
+<tr><th>8. Aprova a retirada do veículo.</th><th></th>
 
 </table>
