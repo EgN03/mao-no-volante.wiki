@@ -15,14 +15,12 @@
 <table border="1" cellpadding="1">
 
 <tr><th>Funcionário</th><th>Sistema</th></tr>
-<tr><th>1. Verifica no sistema a próxima locação aprovada a ser feita.</th><th></th>
-<tr><th>2. Funcionário reserva o veículo.</th><th></th>
-<tr><th></th><th>3. Bloqueia o veículo no sistema.</th>
-<tr><th>4. Verfica no sistema o número do cartão de crédito do cliente.</th><th></th>
-<tr><th></th><th>5. O sistema fornece o número do cartão de crédito.</th>
-<tr><th>6. Faz a pré-autorização do valor da locação e do seguro.</th><th></th> <!--Faz seguro para cobrir eventuais danos no carro. -->
-<tr><th></th><th>7. Contabiliza no sistema a pré-autorização.</th>
-<tr><th>8. Aprova a retirada do veículo.</th><th></th>
+<tr><th></th><th>1. Mostrar relação das locações.</th>
+<tr><th>2. Escolher a locação a ser avaliada.</th><th></th>
+<tr><th></th><th>3. Mostrar detalhes da reserva e das opções de veículos.</th>
+<tr><th>4. Escolher o carro e aprovar a reserva. </th><th></th>
+<tr><th></th><th>5. Mostrar informações ao cliente.</th>
+
 </table>
 
 # Protótipos
