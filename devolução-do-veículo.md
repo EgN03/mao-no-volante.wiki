@@ -14,20 +14,26 @@
 <table border="1" cellpadding="1">
 
 <tr><th>Funcionario</th><th>Sistema</th>
-<tr><th>1. Informa a placa do veículo ao sistema</th><th></th></tr>
+<tr><th>1. Informa a placa do veículo</th><th></th></tr>
 <tr><th></th>  <th>2. Informa as informações da locação</th></tr>
-<tr><th>3. Verifica as informações da locação e Realiza a <br>inspeção do veiculo, salvando avarias no sistema</th>  <th></th></tr>
+<tr><th>3. Verifica as informações da locação</th>  <th></th></tr>
 <tr><th></th>  <th>4. Realiza a cobrança do cartão cadastrado e informa o usuário</th></tr>
 
 </table>
 
-##  Fluxo alternativo - Passo 2 - Danos encontrados durante a inspeção ou atraso da devolução
+##  Fluxo alternativo - Passo 3 - Danos encontrados durante a inspeção
 <table border="1" cellpadding="1">
 <tr><th>Funcionario</th><th>Sistema</th></tr>
-<tr><th>1.1. Calcula o valor da multa a ser aplicada e salva no sistema</th><th></th>
-<tr><th></th><th>1.2.  Informa valor final e continua do passo #4.</th>
+<tr><th>1.1. Recebe o valor dos danos e informa</th><th></th>
+<tr><th></th><th>1.2.  Retorna o valor final e continua do passo #4.</th>
 </table>
 
+##  Fluxo alternativo - Passo 3 - Entrega feita com atraso
+<table border="1" cellpadding="1">
+<tr><th>Funcionario</th><th>Sistema</th></tr>
+<tr><th>1.1. Informa o tempo de atraso</th><th></th>
+<tr><th></th><th>1.2.  Calcula o valor da multa, retorna o valor final e continua do passo #4.</th>
+</table>
 
 ## Protótipo
 
