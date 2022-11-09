@@ -23,6 +23,21 @@
 
 </table>
 
+# Fluxo alternativo
+<table border="1" cellpadding="1">
+<th>Fluxo alternativo - Passo 4 - Se não tiver o carro </th>
+<tr><th>Funcionário</th><th>Sistema</th></tr>
+<tr><th></th><th>1. Sistema mostra que não há tal modelo do veículo.</th>
+<tr><th>2. Funcionário manda email para o   </th><th></th>
+</table>
+
 # Protótipos
+![image](https://user-images.githubusercontent.com/83346303/200745961-54751c00-ec11-4bf9-b652-030863e20f83.png)
+<p>1. Funcionário clica em alguma solicitação de locação na relação.</p>
 
+![image](https://user-images.githubusercontent.com/83346303/200746274-e42f1a9f-3d1b-4d55-b0e4-0eff69cede1a.png)
+<p>2. Sistema mostra os detalhes do solicitação.</p>
+<p>3. Funcionário seleciona o veículo e depois clica em aprovar locação.</p>
 
+![image](https://user-images.githubusercontent.com/83346303/200748029-cd44eb1e-67b0-4e8a-b3b2-b549a9f5e543.png)
+<p>4. Locação aprovada.</p>
