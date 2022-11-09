@@ -15,11 +15,11 @@
 <table border="1" cellpadding="1">
 
 <tr><th>Funcionário</th><th>Sistema</th></tr>
-<tr><th></th><th>1. Mostrar relação das locações.</th>
-<tr><th>2. Escolher a locação a ser avaliada.</th><th></th>
-<tr><th></th><th>3. Mostrar detalhes da reserva e das opções de veículos.</th>
-<tr><th>4. Escolher o carro e aprovar a reserva. </th><th></th>
-<tr><th></th><th>5. Mostrar informações ao cliente.</th>
+<tr><th></th><th>1. Sistema mostra a relação das locações.</th>
+<tr><th>2. Funcionário escolhe a locação a ser avaliada.</th><th></th>
+<tr><th></th><th>3. Sistema mostra os detalhes da reserva e das opções de veículos.</th>
+<tr><th>4. Funcionário escolhe o carro e aprova a reserva. </th><th></th>
+<tr><th></th><th>5. Sistema manda informações ao cliente.</th>
 
 </table>
 
