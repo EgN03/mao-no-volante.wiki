@@ -5,7 +5,7 @@
 <tr><th>Nome</th><td>Solicita e aprova locação</td>
 <tr><th>Atores</th><td>Cliente e Funcionário do Mão no Volante</td>
 <tr><th>Sumário</th><td>Cliente solicita a locação do veículo, Funcionário confirma dados e aprova solicitação.</td>
-<tr><th>Pré-condição</th><td>Não há</td>
+<tr><th>Pré-condição</th><td>Cliente ter cadastro no sistema.</td>
 <tr><th>Pós-condição</th><td>Solicitação da locação foi aceita pelo sistema.</td>
 </table>
 
@@ -15,14 +15,14 @@
 
 <tr><th>Cliente</th><th>Mão no volante</th>
 <tr><th>1. Informa que quer realizar uma locação de um veículo.</th>
-<tr><th></th><th>2. Aplicativo mostra campos e requisita informações a serem preenchidas.</th>
-<tr><th>3. Preenche os dados pessoais dentro do aplicativo (nome, CPF, CNH, foto do RG, endereço eletrônico e telefone) e informa que deseja escolher o veículo.</th>
+<tr><th></th><th>2. Aplicativo disponibiliza tela com opções para log in ou cadastro.</th>
+<tr><th>3. Informa CPF e senha para log in e informa que deseja escolher o veículo.</th>
 <tr><th></th><th>4. Sistema mostra modelos de veículos disponíveis.</th>
 <tr><th>5. Seleciona o modelo de veículo desejado.</th><th></th>
 <tr><th></th><th>6. Sistema volta para a tela de preenchimento dos dados, com a escolha do veículo registrada.</th>
 <tr><th>7. Lê e aceita os termos de uso da locação do veículo.</th><th></th>
 <tr><th>8. Cliente informa que quer enviar seus dados para análise e aprovação.</th><th></th>
-<tr><th></th><th>9. Sistema realiza verificação dos dadose mostra o progresso em tempo real da análise dos dados.</th>
+<tr><th></th><th>9. Sistema realiza verificação dos dados e mostra o progresso em tempo real da análise.</th>
 <tr><th></th><th>10. Sistema finaliza a verificação dos dados, aceitando ou rejeitando a locação.</th>
 </table>
 
