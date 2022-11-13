@@ -59,11 +59,9 @@
 <h3>Dicionário:</h3>
 
 * Atores: 
-1.  Cliente - Vai alugar o veículo, colocar os dados, fazer o pagamento e fazer a devolução do veículo.
-2.  Mão no Volante - Vai receber os dados do Cliente, fazer o recibo do pagamento e concluir a devolução do veículo.
+1.  Cliente - Solicita a locação, efetua a retirada do veículo, faz a devolução e o pagamento da locação.
+2.  Funcionário - Trâmites a locação do veículo.
 * Casos de Uso:
-1.  Alugar veículo - Cliente vai alugar o veículo da locadora Mão no Volante.
-2.  Receber os dados - Mão no volante irá receber os dados do cliente e verificar no DETRAN.
-3.  Pagamento - Cliente vai efetuar o pagamento para a locadora.
-4.  Efetuar recebimento - Mão no volante vai realizar o recebimento do pagamento para o cliente.
-5.  Devolução do veículo - Cliente devolve o veículo para a locadora.
+1.  Solicitar locação - Cliente informa seus dados, escolhe o veículo e solicita a locação.
+2.  Aprovar locação - Funcionário verifica os dados, disponibilidade do veículo e aprova a locação.
+3.  Devolver locação - Cliente faz a devolução e o pagamento da locação do veículo.
