@@ -24,11 +24,19 @@
 </table>
 
 # Fluxo alternativo
+## Passo 4 - Reprovação por multas acima de duas e/ou dois anos de CNH.
 <table border="1" cellpadding="1">
-<th>Fluxo alternativo - Passo 4 - Se não tiver o carro </th>
 <tr><th>Funcionário</th><th>Sistema</th></tr>
-<tr><th></th><th>1. Sistema mostra que não há tal modelo do veículo.</th>
-<tr><th>2. Funcionário manda email para o   </th><th></th>
+<tr><th></th><th>4.1. Sistema informa o que há de problemas na reserva do veículo</th>
+<tr><th>4.2.  Funcionário recusa a locação e informa o cliente. </th><th></th>
+</table>
+
+# Fluxo alternativo
+## Passo 4 - Se houver alguma avaria com o modelo.
+<table border="1" cellpadding="1">
+<tr><th>Funcionário</th><th>Sistema</th></tr>
+<tr><th></th><th>1. Sistema informa que não há tal modelo do veículo.</th>
+<tr><th>2. Funcionário manda email para o cliente informando que não há mais o modelo disponível e oferece um modelo com aluguel superior. </th><th></th>
 </table>
 
 # Protótipos
