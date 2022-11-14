@@ -19,7 +19,7 @@
 > ## Lista de Atividades de negócio.
 
 * Clientes: 
-1. Registrar dados (Dados pessoais como, CPF, CNH, E-mail e telefone).
+1. Registrar dados (Dados pessoais como, CPF, nome, CNH, telefone, email e cartão).
 2. Escolher o modelo do veículo e quantidade de dias da locação.
 3. Efetuar o pagamento.
 4. Devolve o veículo.
