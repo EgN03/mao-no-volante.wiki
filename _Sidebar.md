@@ -1,6 +1,7 @@
 **Home**
 * [HOME](https://github.com/EgN03/mao-no-volante/wiki)
 * [ESPECIFICAÇÃO CASOS DE USO](https://github.com/EgN03/mao-no-volante/wiki/Menu-especificações)
+* [DIAGRAMA DE CLASSE DE DOMÍNIO](https://github.com/EgN03/mao-no-volante/wiki/Diagrama-de-Classe-de-Domínio)
  
  
 **Integrantes do grupo:**
