@@ -59,9 +59,9 @@
 <h3>Dicionário:</h3>
 
 * Atores: 
-1.  Cliente - Solicita a locação, efetua a retirada do veículo, faz a devolução e o pagamento da locação.
-2.  Funcionário - Trâmites a locação do veículo.
+1.  Cliente - Solicita a locação.
+2.  Funcionário - Aprova a locação e realiza a devolução.
 * Casos de Uso:
 1.  Solicitar locação - Cliente informa seus dados, escolhe o veículo e solicita a locação.
 2.  Aprovar locação - Funcionário verifica os dados, disponibilidade do veículo e aprova a locação.
-3.  Devolver locação - Cliente faz a devolução e o pagamento da locação do veículo.
+3.  Devolver locação - Funcionário realiza a devolução e solicita o pagamento.
