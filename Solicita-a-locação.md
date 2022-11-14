@@ -23,11 +23,8 @@
 <tr><th>7. Aceita os termos de uso da locação do veículo.</th><th></th>
 <tr><th>8. Cliente informa que quer enviar seus dados para análise e aprovação.</th><th></th>
 <tr><th></th><th>9. Sistema realiza verificação dos dados e mostra o progresso em tempo real da análise.</th>
-<tr><th></th><th>10. Sistema finaliza a verificação dos dados, aceitando ou rejeitando o registro da locação.</th>
 </table>
 
 ![image](https://user-images.githubusercontent.com/99964266/201770947-1ebc411e-32ce-4a93-835d-5f7657909c5b.png)
 
 ![image](https://user-images.githubusercontent.com/99964266/201771004-3211a905-251a-4bb4-a41f-58380d3bf75e.png)
-
-![image](https://user-images.githubusercontent.com/99964266/201771152-5b38cc42-98f8-4d68-b757-fc124daa0dd3.png)
