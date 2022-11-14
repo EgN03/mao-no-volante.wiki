@@ -37,5 +37,5 @@
 
 ## Protótipo
 
-![image](https://user-images.githubusercontent.com/79601694/193480896-f49ccd7c-2c25-42ac-a81f-9a3b8c415e9e.png)
 
+![WhatsApp Image 2022-11-13 at 23 25 19](https://user-images.githubusercontent.com/79601694/201719958-0f579d38-c26f-49d1-8720-26b29a93a0c3.jpeg)
