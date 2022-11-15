@@ -4,7 +4,7 @@
 <tr><th>Identificador</th><th>UC001</th>
 <tr><th>Nome</th><td>Solicitação da locação.</td>
 <tr><th>Atores</th><td>Cliente e Sistema.</td>
-<tr><th>Sumário</th><td>Cliente solicita a locação do veículo, Sistema encaminha solicitação para Aprovação.</td>
+<tr><th>Sumário</th><td>Cliente solicita a locação do veículo, Sistema encaminha solicitação para aprovação.</td>
 <tr><th>Pré-condição</th><td>Cliente ter cadastro no sistema.</td>
 <tr><th>Pós-condição</th><td>Dados enviados para aprovação.</td>
 </table>
