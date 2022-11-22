@@ -1,6 +1,6 @@
 # Diagramas de Sequência
 ### Gustavo Saad
-* [Locação](.)
+* [Solicitação da locação]()
 ### Enrique Granado
 * [Aprova locação](https://github.com/EgN03/mao-no-volante/wiki/Diagrama-de-Sequência---Aprova-locação)
 ### Enzo Damato
