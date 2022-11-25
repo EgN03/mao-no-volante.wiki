@@ -26,10 +26,10 @@
 <table border="1" cellpadding="1">
 <tr><th>Classe</th><th>Multiplicidade</th>
 <tr><th>Locação</th><th>Associação para 1 Carro, 1 Cliente e 1 Reserva. Cada locação, para ser realizada, precisa estar associada a um veículo, cliente e reserva. Associação para 0..1 Pagamento, O pagamento é realizado no final do processo de locação, ou seja, há um momento no tempo de vida da classe em que a locação não possui pagamento.</th>
-<tr><th>Cliente</th><th>Associação de 0..* Reservas e 0..* Locações, o cliente cadastrado no sistema é permitido ter divérsas reservas e locações ou até nenhuma.</th>
+<tr><th>Cliente</th><th>Associação de 0..* Reservas e 0..* Locações, o cliente cadastrado no sistema é permitido ter diversas reservas e locações ou até nenhuma.</th>
 <tr><th>Reserva</th><th>Associado a 1 Cliente e a 1 Modelo, ou seja, além de não ser permitido haver mais de um por classe, no momento de criação da reserva, tais dados são dados como parâmetro, ou seja, são necessários no momento de criação da reserva.</th>
-<tr><th>Modelo</th><th>Associado a 1 Estacionamento, a 0..* Reservas e a 1..* Carros, Para o modelo existir no sistema, é necessário haver pelo menos um carro e que tal veículo(s) esteja no estacionamento. Além disso, tal modelo pode estar ter sido reservado diversas ou nenhuma vez.</th>
-<tr><th>Estacionamento</th><th>Associado a 0..* Modelos, para a existência de um modelo de veículo no sistema, é necessário antes a existência do estacionamento, ou seja, pode estar assiciado, em algum momento, a zero modelos.</th>
+<tr><th>Modelo</th><th>Associado a 1 Estacionamento, a 0..* Reservas e a 1..* Carros, Para o modelo existir no sistema, é necessário haver pelo menos um carro e que tal veículo(s) esteja no estacionamento. Além disso, tal modelo pode ter sido reservado diversas ou nenhuma vez.</th>
+<tr><th>Estacionamento</th><th>Associado a 0..* Modelos, para a existência de um modelo de veículo no sistema, é necessário antes a existência do estacionamento, ou seja, pode estar associado, em algum momento, a zero modelos.</th>
 <tr><th>Carro</th><th>Associado a 1..* Estados, 0..* Locações e a 1 Modelo, cada veículo pode estar associado a apenas um modelo, quando adicionado no sistema possui apenas um estado e pode estar associado a muitas ou zero locações.</th>
 <tr><th>Estado</th><th>Associado a 1 carro, cada estado pertence a somente um carro.</th>
 <tr><th>Pagamento</th><th>Associado a 1 locação, para haver pagamento é necessário o registro de uma locação.</th>
