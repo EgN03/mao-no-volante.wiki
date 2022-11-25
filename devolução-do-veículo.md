@@ -14,10 +14,11 @@
 <table border="1" cellpadding="1">
 
 <tr><th>Funcionario</th><th>Sistema</th>
-<tr><th>1. Informa a placa do veículo</th><th></th></tr>
-<tr><th></th>  <th>2. Informa as informações da locação</th></tr>
-<tr><th>3. Verifica as informações da locação</th>  <th></th></tr>
-<tr><th></th>  <th>4. Realiza a cobrança do cartão cadastrado e informa o usuário</th></tr>
+<tr><th></th><th>1. Mostra uma lista de locações</th></tr>
+<tr><th>2. Seleciona uma locação e adiciona um pagamento a ela</th>  <th></th></tr>
+<tr><th></th>  <th>3. calcula o valor total da locação e faz a cobrança</th></tr>
+<tr><th></th>  <th>4. Marca a locação como finalizada</th></tr>
+<tr><th></th>  <th>4. Informa o funcionário o sucesso da operação</th></tr>
 
 </table>
 
@@ -28,12 +29,6 @@
 <tr><th></th><th>1.2.  Retorna o valor final e continua do passo #4.</th>
 </table>
 
-##  Fluxo alternativo - Passo 3 - Entrega feita com atraso
-<table border="1" cellpadding="1">
-<tr><th>Funcionario</th><th>Sistema</th></tr>
-<tr><th>1.1. Informa o tempo de atraso</th><th></th>
-<tr><th></th><th>1.2.  Calcula o valor da multa, retorna o valor final e continua do passo #4.</th>
-</table>
 
 ## Protótipo
 
