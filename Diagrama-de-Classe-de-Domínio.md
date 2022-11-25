@@ -14,7 +14,7 @@
 <tr><th>Clientes</th><th>Usuário que deseja fazer a locação do veículo ou **Cliente solicita a locação.** Seus atributos são CPF,senha, nome, CNH, telefone, email e cartão. Métodos: CriaCliente(), ValidaCliente() e Logar(CPF, senha)</th>
 <tr><th>Reserva</th><th>Reserva do pedido para aprovação. Seus atrbituos são DataReserva, DiasReservados, CPFCliente e modeloVeiculo. Métodos: registraReserva(CPF, Modelo), ConsultaModelo() e RemoveReserva().</th>
 <tr><th>Modelo</th><th>Modelo do veículo escolhido pelo cliente. Os atributos são NomeModeloe PrecoDiaria e os métodos de ConsultaCarro() e RegistraModelo().</th>
-<tr><th>Estacionamento</th><th>??????????. Seus atributos são NomeModelo e PrecoDiaria. Métodos: ModelosDisponiveis().</th>
+<tr><th>Estacionamento</th><th>Classe que representa o estoque de todos os veículos. Não tem atributos. Métodos: ModelosDisponiveis().</th>
 <tr><th>Carro</th><th>Carro referente ao modelo escolhido pelo cliente. Os atributos são Placa e Nome. Métodos: ConsultaEstado() e AtualizaEstado().</th>
 <tr><th>Estado</th><th>Estado é o status do carro, disponível, ocupado ou em manutenção. Seus atributos são DataDia, Preco e Estado. Não possui métodos.</th>
 <tr><th>Pagamento</th><th>Cliente vai realizar o pagamento depois da locação ser finalizada. Seus atributos são CPF, FormaPagamento, DataPagamento, valorLocacao e valorMulta. Métodos: ConsultaLocacao() e CalculaAtraso().</th>
@@ -22,4 +22,4 @@
 </table> 
 
 
-## Multiplicidade: <p>Multiplicidade: Associação de Locação 0..* para 1 Veículo, para locação ser realizada, precisa de no máximo 1 veículo e o veículo pode ser alugado nenhuma, uma ou várias vezes. E associação de 1..* para 1 cliente, a locação é realizada por um único cliente e o cliente realiza nenhuma, uma ou várias locações.  FALTA FAZER </p>
+## Multiplicidade: <p>Multiplicidade: Associação de Locação 0..* para 1 Veículo, para locação ser realizada, precisa de exatamente 1 veículo e o veículo pode ser alugado nenhuma, uma ou várias vezes. E associação de 0..* para 1 cliente, a locação é realizada por um único cliente e o cliente realiza nenhuma, uma ou várias locações.  (edit estacionamento, relação entre reserva e locação) </p>
