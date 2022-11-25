@@ -7,25 +7,19 @@
 
 ## Dicionário de dados: 
 
-<!-- <table border="1" cellpadding="1">
-<tr><th>Classe</th><th>Descrição</th></tr>
-<tr><th>Locação</th><th>Alugar um veículo solicitado pelo Cliente. Essa classe tens como atributos, data da locação, data da devolução, valor e status, se está aprovado ou negado.
-Multiplicidade: Composição de 1..* para 1 cliente, classe locação depende da classe Cliente e associação de 0..* para 1 veículo. </th>
-<tr><th>Veículo</th><th>Veículo que o cliente deseja fazer a locação. Teus atributos são placa, modelo, renavam, valor da locação, ano, cor e quilometragem. Associação de 1 veículo para 0..* locações. </th>
-<tr><th>Cliente</th><th>Cliente solicita a locação. Teus atributos são CPF, nome, CNH, telefone, email e cartão.</th>
-<tr><th>Modelo</th><th>Modelo do veículo escolhido pelo cliente. O atributo é a descrição.</th>
- O Veículo tem 1..* modelos.
-</table> -->
-
-
 <table border="1" cellpadding="1">
 <tr><th>Classe</th><th>Descrição</th></tr>
-<tr><th>Locação</th><th>Alugar o veículo solicitado pelo Cliente. Essa classe tem como atributos, data da locação, data da devolução, valor e status, se está aprovado ou negado.
+<tr><th>Locação</th><th>Alugar o veículo solicitado pelo Cliente. Essa classe tem como atributos, DataRetirada, DataDevolucao, CPFCliente, PlacaCarro, Devolvido e Atraso. Métodos: RealizaLocacao(DataRetirada, CPF, Placa), FinalizaLocacao(DataDevolucao) e AdicionarPagamento().
  </th>
-<tr><th>Veículo</th><th>Veículo que o cliente deseja fazer a locação. Seus atributos são placa, modelo, renavam, valor da locação, ano, cor e quilometragem. </th>
-<tr><th>Cliente</th><th>Cliente solicita a locação. Seus atributos são CPF, nome, CNH, telefone, email e cartão.</th>
+<tr><th>Clientes</th><th>Usuário que deseja fazer a locação do veículo ou **Cliente solicita a locação.** Seus atributos são CPF,senha, nome, CNH, telefone, email e cartão. Métodos: CriaCliente(), ValidaCliente() e Logar(CPF, senha)</th>
+<tr><th>Reserva</th><th>Reserva do pedido para aprovação. Seus atrbituos são DataReserva, DiasReservados, CPFCliente e modeloVeiculo. Métodos: registraReserva(CPF, Modelo), ConsultaModelo() e RemoveReserva().</th>
+<tr><th>Modelo</th><th>Modelo do veículo escolhido pelo cliente. Os atributos são NomeModeloe PrecoDiaria e os métodos de ConsultaCarro() e RegistraModelo().</th>
+<tr><th>Estacionamento</th><th>??????????. Seus atributos são NomeModelo e PrecoDiaria. Métodos: ModelosDisponiveis().</th>
+<tr><th>Carro</th><th>Carro referente ao modelo escolhido pelo cliente. Os atributos são Placa e Nome. Métodos: ConsultaEstado() e AtualizaEstado().</th>
+<tr><th>Estado</th><th>Estado é o status do carro, disponível, ocupado ou em manutenção. Seus atributos são DataDia, Preco e Estado. Não possui métodos.</th>
+<tr><th>Pagamento</th><th>Cliente vai realizar o pagamento depois da locação ser finalizada. Seus atributos são CPF, FormaPagamento, DataPagamento, valorLocacao e valorMulta. Métodos: ConsultaLocacao() e CalculaAtraso().</th>
 
 </table> 
 
 
-## Multiplicidade: <p>Multiplicidade: Associação de Locação 0..* para 1 Veículo, para locação ser realizada, precisa de no máximo 1 veículo e o veículo pode ser alugado nenhuma, uma ou várias vezes. E associação de 1..* para 1 cliente, a locação é realizada por um único cliente e o cliente realiza nenhuma, uma ou várias locações.  </p>
+## Multiplicidade: <p>Multiplicidade: Associação de Locação 0..* para 1 Veículo, para locação ser realizada, precisa de no máximo 1 veículo e o veículo pode ser alugado nenhuma, uma ou várias vezes. E associação de 1..* para 1 cliente, a locação é realizada por um único cliente e o cliente realiza nenhuma, uma ou várias locações.  FALTA FAZER </p>
