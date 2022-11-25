@@ -11,7 +11,7 @@
 <tr><th>Classe</th><th>Descrição</th></tr>
 <tr><th>Locação</th><th>Alugar o veículo solicitado pelo Cliente. Essa classe tem como atributos, DataRetirada, DataDevolucao, CPFCliente, PlacaCarro, Devolvido e Atraso. Métodos: RealizaLocacao(DataRetirada, CPF, Placa), FinalizaLocacao(DataDevolucao) e AdicionarPagamento().
  </th>
-<tr><th>Clientes</th><th>Usuário que deseja fazer a locação do veículo ou **Cliente solicita a locação.** Seus atributos são CPF,senha, nome, CNH, telefone, email e cartão. Métodos: CriaCliente(), ValidaCliente() e Logar(CPF, senha)</th>
+<tr><th>Clientes</th><th>Usuário que deseja fazer a locação do veículo. Seus atributos são CPF,senha, nome, CNH, telefone, email e cartão. Métodos: CriaCliente(), ValidaCliente() e Logar(CPF, senha)</th>
 <tr><th>Reserva</th><th>Reserva do pedido para aprovação. Seus atrbituos são DataReserva, DiasReservados, CPFCliente e modeloVeiculo. Métodos: registraReserva(CPF, Modelo), ConsultaModelo() e RemoveReserva().</th>
 <tr><th>Modelo</th><th>Modelo do veículo escolhido pelo cliente. Os atributos são NomeModeloe PrecoDiaria e os métodos de ConsultaCarro() e RegistraModelo().</th>
 <tr><th>Estacionamento</th><th>Classe que representa o estoque de todos os veículos. Não tem atributos. Métodos: ModelosDisponiveis().</th>
