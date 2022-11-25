@@ -1,7 +1,7 @@
 # Diagrama de Classe de Domínio
 
 <!-- ![image](https://user-images.githubusercontent.com/83346303/201569791-6b4768ea-123b-4b27-b9e1-6584443aee80.png)-->
-![image](https://user-images.githubusercontent.com/99964266/203875051-252cdaa4-22c6-46f3-94de-97cea562769c.png)
+![image](https://user-images.githubusercontent.com/99964266/203879299-4868a143-5d7f-448e-8d3c-a18a2ebcd3fb.png)
 <!-- ![image](https://user-images.githubusercontent.com/83346303/202870022-b3cb9e1d-151e-4e94-9e97-d9dcfbe5fcad.png) -->
 
 
